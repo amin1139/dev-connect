@@ -1,0 +1,92 @@
+[
+  {
+    "firstName": "Aarav",
+    "email": "aarav.sharma@example.com",
+    "password": "Aarav@1234",
+    "gender": "male",
+    "age": "23",
+    "bio": "Frontend developer who loves building fast, accessible UIs with React and Redux Toolkit. Open source contributor and coffee addict.",
+    "skill": ["react", "redux", "javascript", "tailwindcss", "typescript"]
+  },
+  {
+    "firstName": "Priya",
+    "email": "priya.verma@example.com",
+    "password": "Priya@2345",
+    "gender": "female",
+    "age": "24",
+    "bio": "Full stack MERN developer with 2 years of experience. Currently exploring system design and microservices.",
+    "skill": ["mongodb", "express", "react", "nodejs", "docker"]
+  },
+  {
+    "firstName": "Rohan",
+    "email": "rohan.mehta@example.com",
+    "password": "Rohan@3456",
+    "gender": "male",
+    "age": "26",
+    "bio": "Backend engineer focused on scalable REST APIs and database optimization. Enjoys solving DSA problems on weekends.",
+    "skill": ["java", "springboot", "mysql", "redis", "aws"]
+  },
+  {
+    "firstName": "Sneha",
+    "email": "sneha.iyer@example.com",
+    "password": "Sneha@4567",
+    "gender": "female",
+    "age": "22",
+    "bio": "UI/UX minded frontend developer. I turn Figma designs into pixel-perfect, responsive websites.",
+    "skill": ["html", "css", "sass", "javascript", "figma"]
+  },
+  {
+    "firstName": "Kabir",
+    "email": "kabir.singh@example.com",
+    "password": "Kabir@5678",
+    "gender": "male",
+    "age": "25",
+    "bio": "Android developer building clean apps with Kotlin and Jetpack Compose. Published 3 apps on Play Store.",
+    "skill": ["kotlin", "android", "jetpack-compose", "firebase", "git"]
+  },
+  {
+    "firstName": "Ananya",
+    "email": "ananya.gupta@example.com",
+    "password": "Ananya@6789",
+    "gender": "female",
+    "age": "27",
+    "bio": "Machine learning engineer working on NLP and recommendation systems. Kaggle expert and tech blogger.",
+    "skill": ["python", "tensorflow", "pytorch", "pandas", "scikit-learn"]
+  },
+  {
+    "firstName": "Vikram",
+    "email": "vikram.rao@example.com",
+    "password": "Vikram@7890",
+    "gender": "male",
+    "age": "28",
+    "bio": "DevOps engineer automating CI/CD pipelines and managing Kubernetes clusters. Believer in infrastructure as code.",
+    "skill": ["docker", "kubernetes", "jenkins", "terraform", "linux"]
+  },
+  {
+    "firstName": "Neha",
+    "email": "neha.joshi@example.com",
+    "password": "Neha@8901",
+    "gender": "female",
+    "age": "23",
+    "bio": "Next.js and TypeScript enthusiast. Building SaaS side projects and writing about web performance.",
+    "skill": ["nextjs", "typescript", "postgresql", "prisma", "graphql"]
+  },
+  {
+    "firstName": "Arjun",
+    "email": "arjun.nair@example.com",
+    "password": "Arjun@9012",
+    "gender": "male",
+    "age": "24",
+    "bio": "Cybersecurity enthusiast and backend developer. Does bug bounty hunting and CTFs in free time.",
+    "skill": ["python", "nodejs", "linux", "burpsuite", "networking"]
+  },
+  {
+    "firstName": "Ishita",
+    "email": "ishita.kapoor@example.com",
+    "password": "Ishita@0123",
+    "gender": "female",
+    "age": "25",
+    "bio": "ServiceNow developer and low-code advocate. Builds workflows, scoped apps and integrations for enterprises.",
+    "skill": ["servicenow", "javascript", "flow-designer", "rest-api", "sql"]
+  }
+]
