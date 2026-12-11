@@ -18,7 +18,6 @@ userRouter.get("/user/requests/received", userAuth, async (req, res) => {
 
     res.json({ data: connection });
   } catch (err) {
-    console.error(err);
     res.status(500).json({ message: "Something went wrong" });
   }
 });
@@ -42,7 +41,6 @@ userRouter.get("/user/friends", userAuth, async (req, res) => {
 
     return res.status(200).json({ friends });
   } catch (err) {
-    console.error(err);
     return res.status(500).json({ message: "Something went wrong" });
   }
 });
@@ -60,7 +58,6 @@ userRouter.get("/feed", userAuth, async (req, res) => {
 
     const hideUser = new Set([loggedInUser.toString()]);
 
-    console.log(hideUser);
 
     connnection.forEach((c) => {
       if (c.toUserId.equals(loggedInUser) && c.status === "interested") return;
@@ -69,7 +66,6 @@ userRouter.get("/feed", userAuth, async (req, res) => {
       hideUser.add(c.toUserId.toString());
     });
 
-    console.log(hideUser);
 
     const user = await User.find({
       _id: { $nin: Array.from(hideUser) },
@@ -80,7 +76,6 @@ userRouter.get("/feed", userAuth, async (req, res) => {
 
     res.json({ data: user });
   } catch (err) {
-    console.log(err);
     res.status(500).json({ message: "Something went wrong" });
   }
 });

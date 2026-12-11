@@ -49,7 +49,12 @@ authRouter.post("/login", async (req, res) => {
 
     var token = user.getJWT();
 
-    res.cookie("token", token);
+    res.cookie("token", token, {
+      httpOnly: true,
+      maxAge: 7 * 24 * 60 * 60 * 1000,
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+    });
 
     const { password: _removed, ...safeUser } = user.toObject();
 
@@ -57,17 +62,14 @@ authRouter.post("/login", async (req, res) => {
       message: "Login successful",
       user: safeUser,
     });
-
   } catch (err) {
     res.status(400).json({ message: err.message });
   }
 });
 
 authRouter.post("/logout", (req, res) => {
-
   res.clearCookie("token");
   res.json({ message: "Logged out successfully" });
-
 });
 
 module.exports = authRouter;

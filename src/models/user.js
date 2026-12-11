@@ -74,7 +74,7 @@ const userSchema = new mongoose.Schema(
 userSchema.methods.getJWT = function(){
   const user = this
 
-  var token = jwt.sign({ id: user._id }, 'DEVConnect@#!246765875645', {expiresIn: "7d"});
+  var token = jwt.sign({ id: user._id }, process.env.JWT_SECRET, {expiresIn: "7d"});
 
   return token
 }
@@ -87,5 +87,5 @@ userSchema.methods.verifyPassword = async function(inputPassword){
   return isMatch
 }
 
-const User = mongoose.model("User", userSchema);
+const User = mongoose.model("User", userSchema); 
 module.exports = User;

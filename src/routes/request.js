@@ -91,7 +91,6 @@ requestRouter.post( "/requests/:status/:toUserId",
       if (err.code === 11000) {
         return res.status(409).json({ message: "Connection already exists" });
       }
-      console.error(err);
       res.status(500).json({ message: "Something went wrong" });
     }
   },
@@ -135,7 +134,6 @@ requestRouter.post(
         status: request.status,
       });
     } catch (err) {
-      console.error(err);
       res.status(500).json({ message: "Something went wrong" });
     }
   },
